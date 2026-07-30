@@ -64,6 +64,17 @@
     </table>
 
 </div>
-
+<script>
+fetch("/api/visitor/log", {
+    method: "POST",
+    headers: {
+        "Content-Type": "application/json"
+    },
+    body: JSON.stringify({
+        page: "Home",
+        action: "Visited Home Page"
+    })
+});
+</script>
 </body>
 </html>
